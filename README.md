@@ -94,6 +94,4 @@ Python · pandas · NumPy · SciPy · Matplotlib · ipywidgets · Open-Meteo API
 - Results are for a single location and a two-year window.
 - Gaps at the very start or end of the data fall back to the nearest known value.
 
-## 📄 License
-
-Add your preferred license here (e.g., MIT).
+ 
